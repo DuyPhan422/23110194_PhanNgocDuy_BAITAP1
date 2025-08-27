@@ -32,7 +32,7 @@ public class LoginServlet extends HttpServlet {
             resp.sendRedirect("/BaiThucHanh1/hello");
         } else {
             // Nếu thông tin sai, chuyển hướng về trang login
-            resp.sendRedirect("/BaiThucHanh1/login");
+            resp.sendRedirect("/BaiThucHanh1/logincookie.html");
         }
     }
 }
